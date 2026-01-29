@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>EduPlatform Landing Page V1</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#137fec",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101922",
+                    },
+                    fontFamily: {
+                        "display": ["Lexend", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "1rem",
+                        "xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Lexend', sans-serif;
+            -webkit-tap-highlight-color: transparent;
+        }
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 font-display">
+<header class="sticky top-0 z-50 bg-white dark:bg-background-dark border-b border-slate-100 dark:border-slate-800 px-4 py-3 flex items-center justify-between">
+<div class="flex items-center gap-3">
+<button class="p-2 -ml-2 rounded-full hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">
+<span class="material-icons text-slate-700 dark:text-slate-300">menu</span>
+</button>
+<div class="flex items-center gap-2">
+<div class="w-8 h-8 bg-primary rounded-lg flex items-center justify-center">
+<span class="material-icons text-white text-lg">school</span>
+</div>
+<span class="font-bold text-lg tracking-tight">Cavec Global</span>
+</div>
+</div>
+<div class="relative group">
+<button class="flex items-center gap-2 p-0.5 pr-2 rounded-full border border-slate-200 dark:border-slate-700 hover:bg-slate-50 dark:hover:bg-slate-800 transition-all">
+<img alt="User Profile" class="w-8 h-8 rounded-full object-cover" data-alt="Professional male user profile avatar circular" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDGYpaBgZrnubfCmiT0c-pXkH4rIs9U3Ancv42Ugvf9vvF9Z8p3zgMKcD6qMJ81aIm5UFtQdRE-AQF74mog6CwWqfGhlFZ7cbIrd3a9Zj7CUTIKohFBB39fgZTm0cHgw7KAP8A3lOlxXyrvtXbEeYK4y8NJz-oVPUqGOlyB9jITdLSy8iz7ELsfsk9at1MDVPMAs-nnVrIJ63iaQHCZJqlD5A_LouSPOfqiuhgM5Zx55_1dt_1YCOyjmUcwAXI25vahXyh4ujpCDxfq"/>
+<span class="material-icons text-sm text-slate-500">expand_more</span>
+</button>
+</div>
+</header>
+<main class="pb-24">
+<section class="mt-6 px-4">
+<div class="relative w-full overflow-hidden rounded-3xl bg-slate-200 dark:bg-slate-800">
+<div class="relative aspect-[4/5] md:aspect-video flex items-end">
+<img alt="Course Hero" class="absolute inset-0 w-full h-full object-cover" data-alt="UI UX design process on laptop screen" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAKeoEjyskSYxoQI5j6ZKGfM_xunHtUUiWTTq4eWz5l80IhKzZDNOtKHE8BlAUWTYPI5_N1ZFULnvoKAZR7ZDr07an6PPGXSjMGjSUFNyihuadGoMSNVwnRGOU8XNEXSDZVEzX8x9TiegaXX3O3AO25OneEHjh1LLcrR8RlVknW2lRDBVNA8bAqQSIbXCvZ34PU5Yhp24OJIT9-B8xHMr5MJaXfxyqQDoP6iDuKx3tYiSApqHBTM3ZB9g6x2XzIn0oKDMrbUFWsNfC6"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-transparent"></div>
+<div class="relative p-6 w-full">
+<span class="inline-block px-3 py-1 bg-primary text-white text-xs font-semibold rounded-lg mb-3 uppercase tracking-wider">Featured</span>
+<h1 class="text-white text-2xl font-bold mb-2">Advanced UI/UX Design Masterclass</h1>
+<p class="text-white/80 text-sm mb-6 line-clamp-2">Master the art of user-centric design with hands-on projects and industry-standard tools.</p>
+<button class="w-full bg-primary hover:bg-primary/90 text-white font-semibold py-4 rounded-xl transition-transform active:scale-[0.98] shadow-lg shadow-primary/20">
+                            Explore Course
+                        </button>
+</div>
+</div>
+<div class="absolute top-6 right-6 flex gap-1.5">
+<div class="w-2 h-2 rounded-full bg-primary"></div>
+<div class="w-2 h-2 rounded-full bg-white/40"></div>
+<div class="w-2 h-2 rounded-full bg-white/40"></div>
+</div>
+</div>
+</section>
+<section class="mt-10">
+<div class="flex items-center justify-between px-4 mb-4">
+<h2 class="text-xl font-bold">Top Mentors</h2>
+<button class="text-primary text-sm font-medium">See All</button>
+</div>
+<div class="flex overflow-x-auto hide-scrollbar gap-4 px-4 snap-x">
+<div class="flex-none w-[170px] bg-white dark:bg-slate-800 p-6 rounded-3xl shadow-sm border border-slate-100 dark:border-slate-700 snap-start text-center">
+<div class="relative w-24 h-24 mx-auto mb-4">
+<img alt="Sarah Jenkins" class="w-full h-full rounded-full object-cover" data-alt="Professional woman smiling for profile portrait" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDVT5rlPG4EtnIrQpDL_uwzLLNhkGnur-zv3U8c0ztVzNjRNxVQOhCFQaOXfrG5WuokGMA58pkIBITUxB_ja-0DC5pODzL5pfnZcON3SCC6Xkdf6_hsngOawUHuaODuAYJGAmr-F27gfFh-kprIrpf_QWdKAmqX39YqXxJLWlrn-U47OauZ0MDcjj0QcbAj4tlia4qySCMdJVElleXy5H9XJxrA4ETpet-d3TFId5AfSU3yIYzl0jNYIFZG6NJCuyumwOQrGFcc-bAI"/>
+</div>
+<h3 class="font-bold text-sm truncate">Sarah Jenkins</h3>
+<p class="text-[11px] text-slate-500 dark:text-slate-400 mb-2">Senior Architect</p>
+<div class="flex items-center justify-center gap-1">
+<span class="material-icons text-amber-400 text-sm">star</span>
+<span class="text-xs font-bold">4.9</span>
+<span class="text-[10px] text-slate-400 font-normal">(128)</span>
+</div>
+</div>
+<div class="flex-none w-[170px] bg-white dark:bg-slate-800 p-6 rounded-3xl shadow-sm border border-slate-100 dark:border-slate-700 snap-start text-center">
+<div class="relative w-24 h-24 mx-auto mb-4">
+<img alt="David Chen" class="w-full h-full rounded-full object-cover" data-alt="Professional man in formal attire portrait" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDSEpd-lqBNtn6qcaK8QM96ggIrTeXY42ZRupSSp1LZfk0izHnFDeDAKP1PnwyZ1SyAK81vtIMAoSIJA9XhhNb1NsD5uZZ-cOJz7yufppJNEBx-89KVbzF77_Q4P73m8yZ_7MZ9A5RzDL3x14fkuQIN6me_pnJ69YXsGoKXVLkaDWCYUR1Y3KzF-F6i_HmdR39wnv9WcVcRS6FCXnYrB3UPf3WM7xoZ8BmegsysICNZMmQg0SvI3VEYw6ctn_mXRBmqcVQ4C9Yp0Ok6"/>
+</div>
+<h3 class="font-bold text-sm truncate">David Chen</h3>
+<p class="text-[11px] text-slate-500 dark:text-slate-400 mb-2">Lead Developer</p>
+<div class="flex items-center justify-center gap-1">
+<span class="material-icons text-amber-400 text-sm">star</span>
+<span class="text-xs font-bold">5.0</span>
+<span class="text-[10px] text-slate-400 font-normal">(210)</span>
+</div>
+</div>
+<div class="flex-none w-[170px] bg-white dark:bg-slate-800 p-6 rounded-3xl shadow-sm border border-slate-100 dark:border-slate-700 snap-start text-center">
+<div class="relative w-24 h-24 mx-auto mb-4">
+<img alt="Maria Garcia" class="w-full h-full rounded-full object-cover" data-alt="Business woman smiling portrait" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCPxz7O-M1-RjnOnuNagWv1zYHIxaCQAbFhLstybRYHUHoTeueMYxmbN6EPo4O2ms8EqoOvOu6n65wdRGxizTk7KVgEzNh7zb4i3dR6DhNwegXYRgfpNZzsz5Rpc4lFFyyD9whq6PIquFE1jiHvu9b5NJFud70pdGZS-Z2T3cvgPUi-vO6ikh7pkSbblqnNvqrPNgj_FVF4lKC1Aqib0NRzYtK_CPD9_qZoY0DAXUVKKOJJ8qmN969J59mmSR2mcPwGdP64QR5nsqlG"/>
+</div>
+<h3 class="font-bold text-sm truncate">Maria Garcia</h3>
+<p class="text-[11px] text-slate-500 dark:text-slate-400 mb-2">Data Scientist</p>
+<div class="flex items-center justify-center gap-1">
+<span class="material-icons text-amber-400 text-sm">star</span>
+<span class="text-xs font-bold">4.8</span>
+<span class="text-[10px] text-slate-400 font-normal">(94)</span>
+</div>
+</div>
+</div>
+</section>
+<section class="mt-10 px-4">
+<h2 class="text-xl font-bold mb-6">Student Success</h2>
+<div class="space-y-6">
+<div class="bg-white dark:bg-slate-800 p-6 rounded-3xl border border-slate-100 dark:border-slate-700 shadow-sm relative">
+<div class="absolute top-6 right-6">
+<span class="material-icons text-primary/10 text-4xl">format_quote</span>
+</div>
+<div class="flex items-center gap-4 mb-4">
+<img alt="Elena Roberts" class="w-12 h-12 rounded-full object-cover" data-alt="Young smiling woman student portrait" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB_BHOflva9SOSq9F0Uo_Pidwy0h6U1JpyyqYzWnRU-d-RnEhQ8ujN0fOu5NhDIIp9diw71A5jPDWAj-MhryTaBl-cGZ9f0U18NB9hYEHMs2HR2Jv77OVZDQBTHHGGGWXaUYiEymHwNDQGkBkuihEox3fDKaATErNUbo1Kumb_NFtTsqhmn8Dut494v3wKlfqhA1kJkd1HPWDCGoMRBsRO96ubmaFcO0tfm5hHtABmFWLMTYX97JvIQLqHG3dXvzLWjHD9HE7g7iajy"/>
+<div>
+<h4 class="font-bold text-sm">Elena Roberts</h4>
+<p class="text-xs text-slate-500 dark:text-slate-400">Junior UI Designer at Canva</p>
+</div>
+</div>
+<p class="text-[14px] leading-relaxed text-slate-600 dark:text-slate-300 italic relative z-10">
+                        "The UI/UX Masterclass was a game-changer. I went from having zero knowledge to landing my dream job in just 4 months. The mentors are top-notch!"
+                    </p>
+</div>
+<div class="bg-white dark:bg-slate-800 p-6 rounded-3xl border border-slate-100 dark:border-slate-700 shadow-sm relative">
+<div class="absolute top-6 right-6">
+<span class="material-icons text-primary/10 text-4xl">format_quote</span>
+</div>
+<div class="flex items-center gap-4 mb-4">
+<img alt="Marcus Thorne" class="w-12 h-12 rounded-full object-cover" data-alt="Young man student portrait with glasses" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDlVvtcr7Ex_w0L7S9JdcAMyVgnUMuAAWH2nZ7UaKBSjlrOJnzV8w8YuZt0Ug63MFMlEEwWMmVjRWcbUi4xVTolKy3dTRmJY40mHHnKNj32YV1n9_cAndGpwWZ8mEkWJ_PQ9eyj3Pyi0rcsK1Q63gwB9l7Pcb3UZtfWmC32JFTpQpD6FpdXHYiF9x-AEpj1-JeXeehlY5uiNE1K5vFO9oFe561miEN2SjqVMRfkjGAk2H7X32VIN8GqmAuhJbM0IsrcN-7by5unLX-y"/>
+<div>
+<h4 class="font-bold text-sm">Marcus Thorne</h4>
+<p class="text-xs text-slate-500 dark:text-slate-400">Full Stack Intern</p>
+</div>
+</div>
+<p class="text-[14px] leading-relaxed text-slate-600 dark:text-slate-300 italic relative z-10">
+                        "Hands-on projects are what set this platform apart. Building real-world apps gave me the confidence I needed to apply for internships."
+                    </p>
+</div>
+</div>
+</section>
+<section class="mt-12 px-4 mb-8">
+<div class="bg-primary/10 dark:bg-primary/20 rounded-[32px] p-10 text-center border border-primary/10">
+<h3 class="text-2xl font-bold mb-2">Join 10k+ learners</h3>
+<p class="text-sm text-slate-600 dark:text-slate-400 mb-8 max-w-[260px] mx-auto">Get weekly updates on new courses and industry insights directly in your inbox.</p>
+<div class="flex flex-col gap-4">
+<input class="w-full px-6 py-4 rounded-2xl border-none bg-white dark:bg-slate-900 focus:ring-2 focus:ring-primary text-sm shadow-sm" placeholder="Enter your email" type="email"/>
+<button class="w-full bg-primary text-white font-semibold py-4 rounded-2xl transition-transform active:scale-[0.98] shadow-lg shadow-primary/20">
+                        Subscribe Now
+                    </button>
+</div>
+</div>
+</section>
+</main>
+<nav class="fixed bottom-0 left-0 right-0 bg-white/90 dark:bg-background-dark/90 backdrop-blur-xl border-t border-slate-100 dark:border-slate-800 px-6 py-3 pb-8 flex justify-between items-center z-50">
+
+  <a href="home.html" class="flex flex-col items-center gap-1 text-primary">
+    <span class="material-icons">home</span>
+    <span class="text-[10px] font-medium">Home</span>
+  </a>
+
+  <a href="courses.html" class="flex flex-col items-center gap-1 text-slate-400 dark:text-slate-500">
+   <span class="material-symbols-outlined font-bold">explore</span>
+    <span class="text-[10px] font-medium">Courses</span>
+  </a>
+
+  <a href="mentors.html" class="flex flex-col items-center gap-1 text-slate-400 dark:text-slate-500">
+    <span class="material-symbols-outlined fill-1">group</span>
+    <span class="text-[10px] font-medium">Mentors</span>
+  </a>
+
+  <a href="university.html" class="flex flex-col items-center gap-1 text-slate-400 dark:text-slate-500">
+   <span class="material-symbols-outlined">account_balance</span>
+    <span class="text-[10px] font-medium">University</span>
+  </a>
+
+</nav>
+
+
+</body>
+</html>
